@@ -1,5 +1,7 @@
 # Video generation
 
+[Tiger vs Lion](tiger-vs-lion.mp4) is a five-second AI-generated wildlife scene with stereo audio.
+
 ## Reproduce the tiger and lion scene
 
 This workflow generates an AI wildlife scene and its stereo soundtrack locally on a Linux x86-64 CPU. It uses stable-diffusion.cpp commit `5544c54`, the six-step HyperFlow H3 Flash FL2VA model, a Qwen3-VL 4B text encoder with ClipProj, and the H3 audio and Sol video decoders.
